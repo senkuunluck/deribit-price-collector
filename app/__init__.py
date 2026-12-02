@@ -1,0 +1,2 @@
+"""Deribit price collector application."""
+
